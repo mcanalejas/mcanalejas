@@ -28,7 +28,7 @@ Software Engineer based in Madrid (+5 years of experience) focused on **automati
 
 <div align="center">
 
-[![Tech Stack](https://skillicons.dev/icons?i=python,java,kubernetes,docker,azure,githubactions,jenkins,linux,react,ts,mysql,mongodb&perline=6)](https://skillicons.dev)
+<img src="https://skillicons.dev/icons?i=python,java,kubernetes,docker,azure,githubactions,jenkins,linux,react,ts,mysql,mongodb&perline=6" alt="Tech Stack" />
 
 </div>
 
