@@ -15,12 +15,13 @@
 
 ### About me
 
-Software Engineer focused on **automation, test engineering, and cloud-native environments** (+5 years of experience across telecom and enterprise systems).
+Software Engineer based in Madrid (+5 years of experience) focused on **automation, test engineering, and cloud-native environments**.
 
 - 📡 **Core Network Automation (4G/5G):** Building and maintaining Java test suites and simulation logic for stress testing, fault tolerance, geo-redundancy, and live upgrades.
-- ⚙️ **Internal Tooling (Python):** Designing CLI tools and autonomous workflows that interpret technical procedures and execute them reliably with minimal manual intervention.
-- ☸️ **Multi-cluster Cloud:** Managing distributed **Kubernetes / Helm** topologies (AKS, OpenShift) and CI/CD pipelines with **Jenkins** and **GitHub Actions**.
-- 🤖 **AI-Assisted Engineering:** Integrating AI assistants and subagent workflows into daily development, troubleshooting, and engineering automation.
+- ⚙️ **Internal Tooling (Python):** Building CLI tools and autonomous workflows that turn technical procedures into reliable execution.
+- ☸️ **Multi-cluster Cloud:** Working with **Kubernetes / Helm** (AKS, OpenShift) and CI/CD pipelines using **Jenkins** and **GitHub Actions**.
+- 🤖 **AI-Assisted Engineering:** Using AI assistants and subagent workflows daily to speed up development and troubleshooting.
+- 🎮 **Off the clock:** Minecraft (redstone & survival), Marvel, Star Wars, and padel.
 
 ---
 
@@ -34,8 +35,6 @@ Software Engineer focused on **automation, test engineering, and cloud-native en
 
 ---
 
-### Highlights
+### Quick note
 
-- 🏅 **Microsoft Certified:** [Azure Fundamentals (AZ-900)](https://www.credly.com/badges/632e4421-cb4f-40df-a439-6d159b1124f8/linked_in_profile)
-- 🧊 **GitHub:** Arctic Code Vault Contributor & Pull Shark
-- 🛠️ Most of my day-to-day engineering work lives in private enterprise repositories — visit my [Portfolio](https://mcanalejas.github.io) or [LinkedIn](https://www.linkedin.com/in/miguel-canalejas/) for the full picture.
+Most of my day-to-day code lives in private company repos — if you want to see my background or just say hi, check out my [Portfolio](https://mcanalejas.github.io) or [LinkedIn](https://www.linkedin.com/in/miguel-canalejas/).
