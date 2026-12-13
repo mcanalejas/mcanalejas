@@ -3,11 +3,10 @@
 # Miguel Canalejas de la Cruz
 
 **Software Engineer · Automation, Cloud & Kubernetes**  
-📍 Madrid, Spain · 🏠 Remote · 💼 Capgemini Engineering (Ericsson)
+📍 Madrid, Spain · 🏠 Remote
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/miguel-canalejas/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white)](https://mcanalejas.github.io)
-[![Azure Certified](https://img.shields.io/badge/Azure_Fundamentals-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)](https://www.credly.com/badges/632e4421-cb4f-40df-a439-6d159b1124f8/linked_in_profile)
 
 </div>
 
@@ -34,6 +33,7 @@ Software Engineer based in Madrid (+5 years of experience) focused on **automati
 
 ---
 
-### Note
+### Certifications & More
 
-Most of my professional engineering work lives in private enterprise repositories. You can view my full background on my [Portfolio](https://mcanalejas.github.io) or [LinkedIn](https://www.linkedin.com/in/miguel-canalejas/).
+- **Certification:** [Microsoft Certified: Azure Fundamentals (AZ-900)](https://www.credly.com/badges/632e4421-cb4f-40df-a439-6d159b1124f8/linked_in_profile)
+- Most of my professional engineering work lives in private enterprise repositories. You can view my full background on my [Portfolio](https://mcanalejas.github.io) or [LinkedIn](https://www.linkedin.com/in/miguel-canalejas/).
